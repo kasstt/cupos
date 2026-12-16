@@ -1,4 +1,58 @@
 {
+ "340287|1": {
+  "codigo": "340287",
+  "seccion": "1",
+  "nombre": "EXPRESIÓN ORAL Y ESCRITA. - OSTRIA REINOSO ,OLGA ESTELA",
+  "horario": "",
+  "cupos": 39,
+  "inscritos": 0,
+  "libres": 39
+ },
+ "340287|2": {
+  "codigo": "340287",
+  "seccion": "2",
+  "nombre": "EXPRESIÓN ORAL Y ESCRITA. - FIGUEROA SALGADO ,ELIZABETH ANDREA",
+  "horario": "",
+  "cupos": 39,
+  "inscritos": 0,
+  "libres": 39
+ },
+ "340287|3": {
+  "codigo": "340287",
+  "seccion": "3",
+  "nombre": "EXPRESIÓN ORAL Y ESCRITA. - FIGUEROA SALGADO ,ELIZABETH ANDREA",
+  "horario": "",
+  "cupos": 38,
+  "inscritos": 0,
+  "libres": 38
+ },
+ "340287|4": {
+  "codigo": "340287",
+  "seccion": "4",
+  "nombre": "EXPRESIÓN ORAL Y ESCRITA. - FIGUEROA SALGADO ,ELIZABETH ANDREA",
+  "horario": "",
+  "cupos": 38,
+  "inscritos": 0,
+  "libres": 38
+ },
+ "340287|5": {
+  "codigo": "340287",
+  "seccion": "5",
+  "nombre": "EXPRESIÓN ORAL Y ESCRITA. - AMAYA GONZÁLEZ ,JUAN PABLO",
+  "horario": "",
+  "cupos": 56,
+  "inscritos": 0,
+  "libres": 56
+ },
+ "340287|6": {
+  "codigo": "340287",
+  "seccion": "6",
+  "nombre": "EXPRESIÓN ORAL Y ESCRITA. - AMAYA GONZÁLEZ ,JUAN PABLO",
+  "horario": "",
+  "cupos": 56,
+  "inscritos": 0,
+  "libres": 56
+ },
  "340481|1": {
   "codigo": "340481",
   "seccion": "1",
@@ -43,5 +97,446 @@
   "cupos": 41,
   "inscritos": 0,
   "libres": 41
+ },
+ "340481|6": {
+  "codigo": "340481",
+  "seccion": "6",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - TAMPE ARAYA ",
+  "horario": "",
+  "cupos": 36,
+  "inscritos": 0,
+  "libres": 36
+ },
+ "340481|7": {
+  "codigo": "340481",
+  "seccion": "7",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - TAMPE ARAYA ",
+  "horario": "",
+  "cupos": 36,
+  "inscritos": 0,
+  "libres": 36
+ },
+ "340481|8": {
+  "codigo": "340481",
+  "seccion": "8",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - TAMPE ARAYA ",
+  "horario": "",
+  "cupos": 35,
+  "inscritos": 0,
+  "libres": 35
+ },
+ "340481|9": {
+  "codigo": "340481",
+  "seccion": "9",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - OPAZO GALAZ ",
+  "horario": "",
+  "cupos": 32,
+  "inscritos": 0,
+  "libres": 32
+ },
+ "340481|10": {
+  "codigo": "340481",
+  "seccion": "10",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - OPAZO GALAZ ",
+  "horario": "",
+  "cupos": 31,
+  "inscritos": 0,
+  "libres": 31
+ },
+ "340481|11": {
+  "codigo": "340481",
+  "seccion": "11",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - IUBINI MUÑOZ",
+  "horario": "",
+  "cupos": 52,
+  "inscritos": 0,
+  "libres": 52
+ },
+ "340481|12": {
+  "codigo": "340481",
+  "seccion": "12",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - IUBINI MUÑOZ",
+  "horario": "",
+  "cupos": 31,
+  "inscritos": 0,
+  "libres": 31
+ },
+ "340481|13": {
+  "codigo": "340481",
+  "seccion": "13",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - IUBINI MUÑOZ",
+  "horario": "",
+  "cupos": 31,
+  "inscritos": 0,
+  "libres": 31
+ },
+ "340481|14": {
+  "codigo": "340481",
+  "seccion": "14",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - RUBIO SUAREZ",
+  "horario": "",
+  "cupos": 47,
+  "inscritos": 0,
+  "libres": 47
+ },
+ "340481|15": {
+  "codigo": "340481",
+  "seccion": "15",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - RUBIO SUAREZ",
+  "horario": "",
+  "cupos": 47,
+  "inscritos": 0,
+  "libres": 47
+ },
+ "340481|16": {
+  "codigo": "340481",
+  "seccion": "16",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - IUBINI MUÑOZ",
+  "horario": "",
+  "cupos": 39,
+  "inscritos": 0,
+  "libres": 39
+ },
+ "340481|17": {
+  "codigo": "340481",
+  "seccion": "17",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - IUBINI MUÑOZ",
+  "horario": "",
+  "cupos": 39,
+  "inscritos": 0,
+  "libres": 39
+ },
+ "340481|18": {
+  "codigo": "340481",
+  "seccion": "18",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - IUBINI MUÑOZ",
+  "horario": "",
+  "cupos": 38,
+  "inscritos": 0,
+  "libres": 38
+ },
+ "340481|19": {
+  "codigo": "340481",
+  "seccion": "19",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - IUBINI MUÑOZ",
+  "horario": "",
+  "cupos": 38,
+  "inscritos": 0,
+  "libres": 38
+ },
+ "340481|20": {
+  "codigo": "340481",
+  "seccion": "20",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - IUBINI MUÑOZ",
+  "horario": "",
+  "cupos": 45,
+  "inscritos": 0,
+  "libres": 45
+ },
+ "340481|21": {
+  "codigo": "340481",
+  "seccion": "21",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - IUBINI MUÑOZ",
+  "horario": "",
+  "cupos": 45,
+  "inscritos": 0,
+  "libres": 45
+ },
+ "340481|22": {
+  "codigo": "340481",
+  "seccion": "22",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - IUBINI MUÑOZ",
+  "horario": "",
+  "cupos": 44,
+  "inscritos": 0,
+  "libres": 44
+ },
+ "340481|23": {
+  "codigo": "340481",
+  "seccion": "23",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - RUBIO SUAREZ",
+  "horario": "",
+  "cupos": 38,
+  "inscritos": 0,
+  "libres": 38
+ },
+ "340481|24": {
+  "codigo": "340481",
+  "seccion": "24",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - RUBIO SUAREZ",
+  "horario": "",
+  "cupos": 38,
+  "inscritos": 0,
+  "libres": 38
+ },
+ "340481|25": {
+  "codigo": "340481",
+  "seccion": "25",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - RUBIO SUAREZ",
+  "horario": "",
+  "cupos": 37,
+  "inscritos": 0,
+  "libres": 37
+ },
+ "340481|26": {
+  "codigo": "340481",
+  "seccion": "26",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - OPAZO GALAZ ",
+  "horario": "",
+  "cupos": 37,
+  "inscritos": 0,
+  "libres": 37
+ },
+ "340481|27": {
+  "codigo": "340481",
+  "seccion": "27",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - OPAZO GALAZ ",
+  "horario": "",
+  "cupos": 36,
+  "inscritos": 0,
+  "libres": 36
+ },
+ "340481|28": {
+  "codigo": "340481",
+  "seccion": "28",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - OPAZO GALAZ ",
+  "horario": "",
+  "cupos": 36,
+  "inscritos": 0,
+  "libres": 36
+ },
+ "340481|29": {
+  "codigo": "340481",
+  "seccion": "29",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - IUBINI MUÑOZ",
+  "horario": "",
+  "cupos": 38,
+  "inscritos": 0,
+  "libres": 38
+ },
+ "340481|30": {
+  "codigo": "340481",
+  "seccion": "30",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - IUBINI MUÑOZ",
+  "horario": "",
+  "cupos": 37,
+  "inscritos": 0,
+  "libres": 37
+ },
+ "340481|31": {
+  "codigo": "340481",
+  "seccion": "31",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - IUBINI MUÑOZ",
+  "horario": "",
+  "cupos": 37,
+  "inscritos": 0,
+  "libres": 37
+ },
+ "340481|32": {
+  "codigo": "340481",
+  "seccion": "32",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - RUBIO SUAREZ",
+  "horario": "",
+  "cupos": 33,
+  "inscritos": 0,
+  "libres": 33
+ },
+ "340481|33": {
+  "codigo": "340481",
+  "seccion": "33",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - RUBIO SUAREZ",
+  "horario": "",
+  "cupos": 32,
+  "inscritos": 0,
+  "libres": 32
+ },
+ "340481|34": {
+  "codigo": "340481",
+  "seccion": "34",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - RUBIO SUAREZ",
+  "horario": "",
+  "cupos": 32,
+  "inscritos": 0,
+  "libres": 32
+ },
+ "340481|35": {
+  "codigo": "340481",
+  "seccion": "35",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - SÁEZ ALARCÓN",
+  "horario": "",
+  "cupos": 39,
+  "inscritos": 0,
+  "libres": 39
+ },
+ "340481|36": {
+  "codigo": "340481",
+  "seccion": "36",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA . - SÁEZ ALARCÓN",
+  "horario": "",
+  "cupos": 38,
+  "inscritos": 0,
+  "libres": 38
+ },
+ "350311|1": {
+  "codigo": "350311",
+  "seccion": "1",
+  "nombre": "PROGRAMA TUTORES: HERRAMIENTAS PARA EL ÉXITO ACADÉMICO. - OPAZO GALAZ ,CATALINA ",
+  "horario": "",
+  "cupos": 60,
+  "inscritos": 0,
+  "libres": 60
+ },
+ "350311|2": {
+  "codigo": "350311",
+  "seccion": "2",
+  "nombre": "PROGRAMA TUTORES: HERRAMIENTAS PARA EL ÉXITO ACADÉMICO. - OPAZO GALAZ ,CATALINA ",
+  "horario": "",
+  "cupos": 59,
+  "inscritos": 0,
+  "libres": 59
+ },
+ "350311|3": {
+  "codigo": "350311",
+  "seccion": "3",
+  "nombre": "PROGRAMA TUTORES: HERRAMIENTAS PARA EL ÉXITO ACADÉMICO. - RUBIO SUAREZ ,MARIANGE",
+  "horario": "",
+  "cupos": 31,
+  "inscritos": 0,
+  "libres": 31
+ },
+ "350311|4": {
+  "codigo": "350311",
+  "seccion": "4",
+  "nombre": "PROGRAMA TUTORES: HERRAMIENTAS PARA EL ÉXITO ACADÉMICO. - RUBIO SUAREZ ,MARIANGE",
+  "horario": "",
+  "cupos": 31,
+  "inscritos": 0,
+  "libres": 31
+ },
+ "350311|5": {
+  "codigo": "350311",
+  "seccion": "5",
+  "nombre": "PROGRAMA TUTORES: HERRAMIENTAS PARA EL ÉXITO ACADÉMICO. - RUBIO SUAREZ ,MARIANGE",
+  "horario": "",
+  "cupos": 31,
+  "inscritos": 0,
+  "libres": 31
+ },
+ "350311|6": {
+  "codigo": "350311",
+  "seccion": "6",
+  "nombre": "PROGRAMA TUTORES: HERRAMIENTAS PARA EL ÉXITO ACADÉMICO. - RUBIO SUAREZ ,MARIANGE",
+  "horario": "",
+  "cupos": 31,
+  "inscritos": 0,
+  "libres": 31
+ },
+ "350311|7": {
+  "codigo": "350311",
+  "seccion": "7",
+  "nombre": "PROGRAMA TUTORES: HERRAMIENTAS PARA EL ÉXITO ACADÉMICO. - RUBIO SUAREZ ,MARIANGE",
+  "horario": "",
+  "cupos": 31,
+  "inscritos": 0,
+  "libres": 31
+ },
+ "350311|8": {
+  "codigo": "350311",
+  "seccion": "8",
+  "nombre": "PROGRAMA TUTORES: HERRAMIENTAS PARA EL ÉXITO ACADÉMICO. - RUBIO SUAREZ ,MARIANGE",
+  "horario": "",
+  "cupos": 31,
+  "inscritos": 0,
+  "libres": 31
+ },
+ "350311|9": {
+  "codigo": "350311",
+  "seccion": "9",
+  "nombre": "PROGRAMA TUTORES: HERRAMIENTAS PARA EL ÉXITO ACADÉMICO. - OPAZO GALAZ ,CATALINA ",
+  "horario": "",
+  "cupos": 44,
+  "inscritos": 0,
+  "libres": 44
+ },
+ "350311|10": {
+  "codigo": "350311",
+  "seccion": "10",
+  "nombre": "PROGRAMA TUTORES: HERRAMIENTAS PARA EL ÉXITO ACADÉMICO. - OPAZO GALAZ ,CATALINA ",
+  "horario": "",
+  "cupos": 43,
+  "inscritos": 0,
+  "libres": 43
+ },
+ "350312|1": {
+  "codigo": "350312",
+  "seccion": "1",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA. - SÁEZ ALARCÓN ",
+  "horario": "",
+  "cupos": 54,
+  "inscritos": 0,
+  "libres": 54
+ },
+ "350312|2": {
+  "codigo": "350312",
+  "seccion": "2",
+  "nombre": "PROGRAMA TUTORES: PROCESO DE ADAPTACIÓN A LA VIDA UNIVERSITARIA. - SÁEZ ALARCÓN ",
+  "horario": "",
+  "cupos": 53,
+  "inscritos": 0,
+  "libres": 53
+ },
+ "350388|1": {
+  "codigo": "350388",
+  "seccion": "1",
+  "nombre": "TALLER DE DEFENSA PERSONAL. - ÓRDENES VALENZUELA ,MAURO ISRAEL",
+  "horario": "",
+  "cupos": 62,
+  "inscritos": 0,
+  "libres": 62
+ },
+ "350392|1": {
+  "codigo": "350392",
+  "seccion": "1",
+  "nombre": "PRIMEROS AUXILIOS. - JEREZ GUZMÁN ,NAYADETH SOLEDAD",
+  "horario": "",
+  "cupos": 62,
+  "inscritos": 0,
+  "libres": 62
+ },
+ "350392|2": {
+  "codigo": "350392",
+  "seccion": "2",
+  "nombre": "PRIMEROS AUXILIOS. - JEREZ GUZMÁN ,NAYADETH SOLEDAD",
+  "horario": "",
+  "cupos": 62,
+  "inscritos": 0,
+  "libres": 62
+ },
+ "350392|3": {
+  "codigo": "350392",
+  "seccion": "3",
+  "nombre": "PRIMEROS AUXILIOS. - JEREZ GUZMÁN ,NAYADETH SOLEDAD",
+  "horario": "",
+  "cupos": 62,
+  "inscritos": 0,
+  "libres": 62
+ },
+ "350395|1": {
+  "codigo": "350395",
+  "seccion": "1",
+  "nombre": "TALLER DE COMUNICACIÓN JURÍDICA ORAL Y ESCRITA. - ESPEJO FLORES ,HÉCTOR LUIS",
+  "horario": "",
+  "cupos": 60,
+  "inscritos": 0,
+  "libres": 60
+ },
+ "350395|2": {
+  "codigo": "350395",
+  "seccion": "2",
+  "nombre": "TALLER DE COMUNICACIÓN JURÍDICA ORAL Y ESCRITA. - ESPEJO FLORES ,HÉCTOR LUIS",
+  "horario": "",
+  "cupos": 59,
+  "inscritos": 0,
+  "libres": 59
  }
 }
